@@ -1,4 +1,4 @@
-# Živjo, sem matej cusin! 👋
+# Živjo, sem Matej Čušin! 👋
 
 💻 dijak/študent, ki raziskuje svet programiranja, spletnega razvoja in odprte kode. 💻
 
